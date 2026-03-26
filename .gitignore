@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+dist/
+build/
+.angular/
+out/
+
+# Environment / Secret files
+.env
+*.log
+
+# Editor & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# OneDrive specific
+[Vv]ersion [Hh]istory/
